@@ -3,13 +3,14 @@
 
 /* Color Theme & Variables */
 :root {
-    --primary-green: #059669;
-    /* Trustworthy healthcare green */
-    --primary-green-dark: #047857;
-    --accent-blue: #0ea5e9;
-    /* Refreshing light blue */
-    --accent-blue-dark: #0284c7;
-    --light-blue-bg: #f0f9ff;
+    --primary-blue: #487CDF;
+    /* User's requested blue */
+    --primary-blue-dark: #3a69c0;
+    /* Darker shade for hovers */
+    --accent-blue: #487CDF;
+    --accent-blue-dark: #3a69c0;
+    --light-blue-bg: #f8fafc;
+    /* Subtle light blue background */
     --white: #ffffff;
     --text-dark: #1f2937;
     --text-light: #4b5563;
@@ -87,7 +88,7 @@ nav {
     gap: 12px;
     font-size: 1.6rem;
     font-weight: 800;
-    color: var(--primary-green);
+    color: var(--primary-blue);
     text-decoration: none;
     letter-spacing: -0.5px;
 }
@@ -113,24 +114,24 @@ nav {
 }
 
 .nav-links li a:hover {
-    color: var(--primary-green);
+    color: var(--primary-blue);
 }
 
 .contact-btn {
-    background-color: var(--primary-green);
+    background-color: var(--primary-blue);
     color: var(--white) !important;
     padding: 0.6rem 1.5rem;
     border-radius: 50px;
     display: flex;
     align-items: center;
     gap: 8px;
-    box-shadow: 0 4px 15px rgba(5, 150, 105, 0.25);
+    box-shadow: 0 4px 15px rgba(72, 124, 223, 0.25);
 }
 
 .contact-btn:hover {
-    background-color: var(--primary-green-dark);
+    background-color: var(--primary-blue-dark);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(5, 150, 105, 0.3);
+    box-shadow: 0 6px 20px rgba(72, 124, 223, 0.3);
 }
 
 .hamburger {
@@ -168,7 +169,7 @@ nav {
     right: -100px;
     width: 600px;
     height: 600px;
-    background: linear-gradient(135deg, rgba(14, 165, 233, 0.1), rgba(5, 150, 105, 0.05));
+    background: linear-gradient(135deg, rgba(72, 124, 223, 0.1), rgba(72, 124, 223, 0.05));
     border-radius: 50%;
     z-index: 1;
 }
@@ -189,7 +190,7 @@ nav {
 }
 
 .hero-content h1 span {
-    color: var(--primary-green);
+    color: var(--primary-blue);
 }
 
 .hero-content p {
@@ -213,7 +214,7 @@ nav {
     font-weight: 600;
     font-size: 1.05rem;
     transition: var(--transition);
-    box-shadow: 0 4px 15px rgba(14, 165, 233, 0.3);
+    box-shadow: 0 4px 15px rgba(72, 124, 223, 0.3);
     border: 2px solid var(--accent-blue);
     display: inline-block;
 }
@@ -226,8 +227,8 @@ nav {
 
 .btn-secondary {
     background-color: transparent;
-    color: var(--primary-green);
-    border: 2px solid var(--primary-green);
+    color: var(--primary-blue);
+    border: 2px solid var(--primary-blue);
     padding: 0.9rem 2rem;
     text-decoration: none;
     border-radius: 50px;
@@ -238,9 +239,9 @@ nav {
 }
 
 .btn-secondary:hover {
-    background-color: var(--primary-green);
+    background-color: var(--primary-blue);
     color: var(--white);
-    box-shadow: 0 4px 15px rgba(5, 150, 105, 0.2);
+    box-shadow: 0 4px 15px rgba(72, 124, 223, 0.2);
 }
 
 .hero-image {
@@ -288,7 +289,7 @@ nav {
 
 .info-card:nth-child(1) {
     animation-delay: 0.3s;
-    border-bottom-color: var(--primary-green);
+    border-bottom-color: var(--primary-blue);
 }
 
 .info-card:nth-child(2) {
@@ -298,7 +299,7 @@ nav {
 
 .info-card:nth-child(3) {
     animation-delay: 0.5s;
-    border-bottom-color: var(--primary-green);
+    border-bottom-color: var(--primary-blue);
 }
 
 .info-card:hover {
@@ -371,7 +372,7 @@ nav {
     background: var(--light-blue-bg);
     padding: 2.5rem;
     border-radius: 20px;
-    border-left: 6px solid var(--primary-green);
+    border-left: 6px solid var(--primary-blue);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
 }
 
@@ -387,7 +388,7 @@ nav {
 }
 
 .detail-item i {
-    color: var(--primary-green);
+    color: var(--primary-blue);
     font-size: 1.4rem;
     margin-top: 3px;
     background: var(--white);
@@ -435,7 +436,7 @@ nav {
 
 /* Call to Action */
 .cta {
-    background: linear-gradient(135deg, var(--primary-green), var(--primary-green-dark));
+    background: linear-gradient(135deg, var(--primary-blue), var(--primary-blue-dark));
     padding: 5rem 5%;
     text-align: center;
     color: var(--white);
@@ -478,7 +479,7 @@ nav {
 
 .cta .btn-cta {
     background-color: var(--white);
-    color: var(--primary-green-dark);
+    color: var(--primary-blue-dark);
     border-color: var(--white);
     font-size: 1.15rem;
     padding: 1rem 2.5rem;
@@ -522,7 +523,7 @@ footer {
     bottom: 0;
     width: 40px;
     height: 3px;
-    background-color: var(--primary-green);
+    background-color: var(--primary-blue);
     border-radius: 2px;
 }
 
